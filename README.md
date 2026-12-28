@@ -5,7 +5,7 @@
 
 This product is provided strictly for educational, informational, and research purposes only.
 
-By accessing, downloading, installing, or using this product, you acknowledge and agree that **I assume no responsibility, ownership, liability, or involvement in any actions, activities, or consequences resulting from its use.**
+By accessing or using this product, you acknowledge and agree that **I assume no responsibility, ownership, liability, or involvement in any actions, activities, or consequences resulting from its use.**
 
 Any use of this product is entirely at your own risk. You are solely responsible for how you choose to use, modify, distribute, or interact with it, including any consequences that may arise from such actions.
 
